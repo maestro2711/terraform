@@ -1,0 +1,26 @@
+# Fichiers et répertoires générés par Terraform (DOIVENT être ignorés)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+*.tfplan.json
+.terraform.lock.hcl
+
+# Fichiers de variables sensibles
+# Il est fortement recommandé d'utiliser un fichier de variables pour les secrets
+# et de NE PAS le committer.
+*.auto.tfvars
+*.auto.tfvars.json
+*.tfvars
+*.tfvars.json
+
+# Fichiers générés par d'autres outils courants utilisés avec Terraform
+# Fichiers de configuration IDE/éditeur (souvent utilisés avec Terraform)
+.vscode/
+.idea/
+*~
+# Logs, archives, et autres
+*.log
+*.zip
