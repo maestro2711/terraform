@@ -1,10 +1,10 @@
-output "created_repository"{
+output "create_directory"{
     description = "value of created repository"
-    value = "${local_file.create_a_repository.filename}"    
+    value = local_file.create_a_repository.filename  
 
 }
 
-output "created_file"{
+output "create_file"{
     description = "value of created repository"
     value = local_file.create_a_file.file_permission   
 
